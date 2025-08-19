@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+.env
+.venv/
+*.env
+
+# Logs
+logs/
+output/
+
+# Airflow
+airflow.cfg
+unittests.cfg
+
+# Docker
+*.pid
+
+# VS Code
+.vscode/
